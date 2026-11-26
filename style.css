@@ -253,7 +253,7 @@ nav a:hover {
 
 /* Remove default bullet points */
 .skill-category ul {
-    list-style: none;
+    list-style: square;
     padding: 0;
 }
 
